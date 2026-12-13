@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "cohort": "Fall 2026",
+  "review": {
+    "status": "instructor-reviewed aggregate summary",
+    "instructorVerifiedInputs": [
+      "retention",
+      "final digital independence",
+      "additional achievement total",
+      "survey participation",
+      "program narratives"
+    ]
+  },
+  "participation": {
+    "enrolled": 12,
+    "retained": 12,
+    "retentionRate": 100,
+    "bridgeAttendanceAverage": 97.1667,
+    "bridgeAttendanceReported": 12,
+    "icapsAttendanceAverage": 89.8333,
+    "icapsAttendanceReported": 12
+  },
+  "googleAiEssentials": {
+    "certificatesEarned": 12,
+    "outcomesReported": 12,
+    "attainmentRate": 100,
+    "finalCohortAttainmentDate": "2026-12-01"
+  },
+  "digitalReadiness": {
+    "baselineAverage": 1.8167,
+    "baselineReported": 12,
+    "followUpAverage": 1.9944,
+    "followUpReported": 12,
+    "averageGrowth": 0.1778,
+    "growthReported": 12,
+    "independentAllSkills": 11,
+    "independenceAssessed": 12,
+    "growthSkillCount": 15,
+    "finalSkillCount": 16,
+    "scaleMaximum": 2,
+    "method": "Informal teacher observations during authentic classroom tasks; scores indicate assistance needed, not standardized assessment or comprehensive digital literacy mastery. Growth compares 15 skills assessed at both checkpoints, excluding Coursera navigation because access was unavailable at baseline. Final independence includes all 16 assessed skills."
+  },
+  "workforcePreparation": {
+    "resumesCompleted": 12,
+    "resumeOutcomesReported": 12,
+    "coverLettersCompleted": 7,
+    "coverLetterOutcomesReported": 12
+  },
+  "northstar": {
+    "studentsWithCertificate": 12,
+    "totalCertificatesEarned": 94,
+    "outcomesReported": 12
+  },
+  "additionalAchievements": {
+    "googleAccelerateJobSearchCertificates": 2
+  },
+  "survey": {
+    "eligible": 12,
+    "responded": 10,
+    "responseRate": 83.3333
+  },
+  "highlights": [
+    "Persistence and achievement\nAll 12 enrolled students persisted and earned Google AI Essentials certificates.",
+    "Instructional pacing\nThe instructor identified November 19 as a useful planning reference for students following the planned in-class Coursera pacing. It was an instructional goal, not a formal deadline. This observation will inform future cohort planning.",
+    "Learning beyond the core curriculum\nAll 12 students earned optional Northstar Digital Literacy certificates. Two also earned Google Accelerate Your Job Search certificates."
+  ],
+  "reflections": [
+    "Digital readiness\nProvide additional practice with Google Docs sharing and access permissions.",
+    "Online learning\nContinue scaffolding navigation of the Coursera interface.",
+    "Workforce preparation\nIntroduce cover letters earlier, allowing more time for revision and instructor feedback.",
+    "Progress monitoring\nUse dated Coursera checkpoints if midpoint progress is collected in future cohorts. No midpoint outcome is reported for Fall 2026."
+  ]
+}
